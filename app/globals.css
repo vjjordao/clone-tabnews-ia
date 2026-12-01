@@ -104,6 +104,10 @@ h1 {
   outline-offset: 4px;
 }
 
+.confete {
+  pointer-events: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

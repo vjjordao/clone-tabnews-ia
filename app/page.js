@@ -1,3 +1,5 @@
+import Confetti from "./confetti";
+
 async function contarConteudosPublicados() {
   try {
     const resposta = await fetch(
@@ -23,6 +25,7 @@ export default async function Home() {
 
   return (
     <main className="pagina">
+      <Confetti />
       <section className="cartao" aria-labelledby="titulo">
         <span className="icone" aria-hidden="true">✦</span>
         <p className="sobretitulo">TabNews · em construção</p>
