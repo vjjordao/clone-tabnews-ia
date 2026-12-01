@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Bom dia!",
-  description: "Uma saudação para amantes do café da manhã.",
+  title: "Em construção | TabNews",
+  description: "Estamos neste exato momento reconstruindo o TabNews.",
 };
 
 export default function RootLayout({ children }) {
